@@ -1,0 +1,34 @@
+server:
+  host: "0.0.0.0"
+  port: "8080"
+  mode: "debug"
+
+database:
+  host: "localhost"
+  port: "3306"
+  username: "your_mysql_username"
+  password: "your_mysql_password"
+  dbname: "hertz_auth_db"
+  charset: "utf8mb4"
+  max_idle_conns: 10
+  max_open_conns: 100
+  conn_max_lifetime: 3600
+
+redis:
+  host: "localhost"
+  port: "6379"
+  password: "your_redis_password"
+  db: 0
+  pool_size: 10
+  min_idle_conns: 5
+
+jwt:
+  secret: "your_jwt_secret_key"
+  expire_time: 24
+  issuer: "hertz-auth-system"
+
+log:
+  level: "info"
+  format: "text"
+  output: "stdout"
+  filename: "logs/app.log"
